@@ -1,0 +1,53 @@
+!DOCTYPE <html>
+
+</html> lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meine Seite</title>
+</head>
+
+<body>
+    <h1>Willkommen!</h1>
+    <p>Das ist mein erster Absatz.</p>
+    <button>Klick mich</button>
+</body>
+
+</html>
+/* style.css */
+
+
+body {font-family: Arial, sans-serif;background-color: #f5f5f5;margin: 0;padding: 20px;}
+
+
+h1 {
+color:#534AB7;
+font-size: 2rem;
+}
+
+
+button{
+background: #534AB7;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 8px;
+cursor: pointer;
+}
+// script.js
+
+
+const button = document.querySelector('button');
+const titel = document.querySelector('h1');
+
+
+button.addEventListener('click', function() {
+title.textContent = 'Du hast geklickt!';
+titel.style.color = '#EF9F27';
+});
+
+
+// Daten vom Server laden (Beispiel)
+fetch('https.example.com/daten')
+.then(response => response.json())
+.then(data => console.log(data));
